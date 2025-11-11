@@ -1,0 +1,15 @@
+/* pc */
+@media screen and (min-width: 992px) {
+}
+/* tablet and mb */
+@media screen and (max-width: 991px) {
+  .navbar ul {
+    display: none;
+  }
+}
+/* tablet */
+@media screen and (min-width: 768px) and (max-width: 991px) {
+}
+/* pc */
+@media screen and (max-width: 767px) {
+}
